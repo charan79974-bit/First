@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three-Part Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            display: grid;
+            grid-template-rows: 30% 70%; /* First row takes 30%, second row takes 70% */
+            height: 100vh; /* Make the body fill the viewport height */
+        }
+
+        .part1 {
+            height:"30%";
+            background-color:"";
+            padding: 20px;
+            text-align: center;
+        }
+
+        .part2-and-3-container {
+            display: grid;
+            grid-template-columns: 30% 70%; /* Two columns within this container */
+        }
+
+        .part2 {
+            height:"1800";
+            background-color: lightgreen;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .part3 {
+             HEIGHT:"1800";
+            background-color: lightcoral;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="part1">
+        <h></h1>
+     <img src="mrcet logo.jpg" alt=""width="1800" height="200"
+        
+    </div>
+
+    <div class="part2-and-3-container">
+        <div class="part2">
+            <h2>BRANCH</h2>
+            <H3>COMPUTER SCIENCE ENGINEERING</H3>
+            <H3>ELECTRONIC COMMUNICATION ENGINEERING </H3>
+            <H3>ELECTRICAL AND ELECTRONIC ENGINEERING </H3>
+        </div>
+        <div class="part3">
+            <h2>LIST OF FACULTY</h2>
+            <h3>manoj</h3>
+            <h3>morigadi</h3>
+        </div>
+    </div>
+</body>
+</html>

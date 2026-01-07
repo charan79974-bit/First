@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three-Part Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            display: grid;
+            grid-template-rows: 30% 70%; /* First row takes 30%, second row takes 70% */
+            height: 100vh; /* Make the body fill the viewport height */
+        }
+
+        .part1 {
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .part2-and-3-container {
+            display: grid;
+            grid-template-columns: 30% 70%; /* Two columns within this container */
+        }
+
+        .part2 {
+            background-color: lightgreen;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .part3 {
+            background-color: lightcoral;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="part1">
+        <h1>Part 1 (Row: 30%)</h1>
+        <p>This is the first part of the layout, occupying 30% of the total height.</p>
+    </div>
+
+    <div class="part2-and-3-container">
+        <div class="part2">
+            <h2>Part 2 (Column: 30%)</h2>
+            <p>This is the second part, occupying 30% of the remaining width.</p>
+        </div>
+        <div class="part3">
+            <h2>Part 3 (Column: 70%)</h2>
+            <p>This is the third part, occupying 70% of the remaining width.</p>
+        </div>
+    </div>
+</body>
+</html>
